@@ -75,26 +75,26 @@ You can safely ignore .sp and .inc as those are for scripting
 
 # Troubleshooting
 
-Q. I am having trouble installing and using SteamCMD
+Q. I am having trouble installing and using SteamCMD  
 A. See the [Valve Developer Community wiki](https://developer.valvesoftware.com/wiki/SteamCMD) for insight.
 
-Q. My TF2 server console is blank
+Q. My TF2 server console is blank  
 A. Use the script file, `-console` is needed.
 
-Q. MetaMod:Source is not loading
+Q. MetaMod:Source is not loading  
 A. See console for errors, use the command `meta` to check if it's running.
 
-Q. SourceMod is not loading
+Q. SourceMod is not loading  
 A. See console for errors, use the command `sm` to check if it's running.
 
-Q. One of the dependencies is not loading
+Q. One of the dependencies is not loading  
 A. See console for errors, check the plugin on it's error.
 
-Q. Zombie Riot is not loading
+Q. Zombie Riot is not loading  
 A. See console for errors, check the plugin on it's error.
 
-Q. Models and sounds are errors
+Q. Models and sounds are errors  
 A. Make sure sv_pure on your server is set to 0, restart your **client** and server afterwards.
 
-Q. Zombies aren't moving
+Q. Zombies aren't moving  
 A. Make sure the map has a nav mesh (.nav for the map), generate one using nav_generate.
