@@ -41,7 +41,7 @@ srcds.exe -console -game tf +sv_pure 0 +map zr_evil_pumpkin_farm_v16
 2. Extract it to your server in your `tf` folder (lines up to be tf/addons/metamod/)
 
 # Installing SourceMod
-(For more information, see the [AlliedModders Wiki](https://wiki.alliedmods.net/Installing_Metamod:Source)
+(For more information, see the [AlliedModders Wiki](https://wiki.alliedmods.net/Installing_SourceMod)
 
 1. Download [SourceMod](https://www.sourcemod.net/downloads.php?branch=dev) (As of this writing, version 1.12 or newer)
 2. Extract it to your server in your `tf` folder (lines up to be tf/addons/sourcemod/)
