@@ -73,6 +73,20 @@ You can safely ignore .sp and .inc as those are for scripting
 ![image](https://github.com/artvin01/TF2-Zombie-Riot/assets/15969488/f460adce-f34c-441a-89e8-c4cca053503e)
 ![image](https://github.com/artvin01/TF2-Zombie-Riot/assets/15969488/8bea7dd2-f276-40e5-b4c1-3e1ae7ca47c6)
 
+4. Add entries to your `addons/sourcemod/configs/database.cfg`
+```
+"zr_local"
+{
+	"driver"			"sqlite"
+	"database"			"zr_local_database"
+}
+"zr_global"
+{
+	"driver"			"sqlite"
+	"database"			"zr_global_database"
+}
+```
+
 # Troubleshooting
 
 Q. I am having trouble installing and using SteamCMD  
