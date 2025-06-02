@@ -14,7 +14,7 @@ General guidelines to follow:
 no forgiveness, 9999999 dmg slash
 make sure to filter for only npcs regarding this.
 
--Make sure any and all places where palyers can go, you can WALK to, npcs cant jump automatically, they can jump if you use nav_jump (See nav instructions below)
+-Make sure any and all places where players can go, you can WALK to, npcs cant jump automatically, they can jump if you use nav_jump (See nav instructions below)
 
 -make sure your map has atleast 4-32 spawnpoints, depending on mapsize, the plugin will see what spawn is closest and spawns npcs there.
 
@@ -41,6 +41,9 @@ It prevents creep such as the deep sea one
 ## nav_dont_hide
 Marks the spot as a stuckspot, being on it immediently triggers the servers anti stuck.
 usually combined with nav_avoid
+
+## nav_jump
+Make 2 navs that connect to eachother with nav_jumps, npcs will jump between them if neccecary. their Jump are not 100% accurate, however.
 
 If you nav a map and notice npcs getting stuck on corners, follow this video for guidance:
 https://github.com/user-attachments/assets/2e9a9b37-217a-4c85-a2c7-63a677cf9b0c
