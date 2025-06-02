@@ -92,3 +92,5 @@ do it with a 1 second delay.
 
 ## Make sure to pack the map with the nav when uploading it to the workshop.
 
+Heres a video guide aswell!
+https://youtu.be/qy0u5KbGwKM
