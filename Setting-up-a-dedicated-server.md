@@ -51,7 +51,7 @@ srcds.exe -console -game tf +sv_pure 0 +map zr_evil_pumpkin_farm_v16
 .smx files should belong in your addons/sourcemod/plugins folder
 You can safely ignore .sp and .inc as those are for scripting
 
-1. Download [TF2Attributes](https://github.com/nosoop/tf2attributes/releases) (.smx to plugins, .txt to gamedata)
+1. Download [TF2Attributes](https://github.com/FlaminSarge/tf2attributes/releases) (.smx to plugins, .txt to gamedata)
 2. Download [SM-TFEconData](https://github.com/nosoop/tf2attributes/releases) (.smx to plugins, .txt to gamedata)
 3. Download [SM-TFUtils](https://github.com/nosoop/SM-TFUtils/releases) (.smx to plugins, .txt to gamedata)
 4. Download [File Network](https://github.com/Batfoxkid/File-Network/releases) (.smx to plugins, .txt to gamedata)
