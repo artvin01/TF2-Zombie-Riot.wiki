@@ -8,7 +8,7 @@ General guidelines to follow:
 
 -Player clips block players and red npcs
 
--If theres any stuckspot the plugin doesnt auto detect, please mark them with a func trigger hurt with DROWn dmg, forgivenes and 20 -> 2000 dmg
+-If theres any stuckspot the plugin doesnt auto detect, please mark them with a func trigger hurt with ```DROWN``` dmg, forgivenes and 20 -> 2000 dmg
 
 -dont make any anti npc trigger hurts, but if you do:
 no forgiveness, 9999999 dmg slash
@@ -89,6 +89,17 @@ This does not trigger in freeplay.
 
 When any new brush opens up, please call ```nav_reloader```, its needed as some navs are marked as blocked by the game, and removing the brushes doesnt automatically unblock those navs.
 do it with a 1 second delay.
+
+extras:
+Zr Allows you to have info targets with settings.
+```zr_nomusic``` Disables ZR music.
+```zr_xeno_extras``` Makes the map have xeno lab logic.
+```zr_alternative_extras``` Allows Hyperblitzkrieg.
+```zr_disablespawn_protection``` Disables spawn protection entirely.
+
+Spawn protection rules:
+by default ZR will give npcs a spawn protection of 0.5 seconds.
+If an npc is seen to be inside a ```nav_avoid``` or any type of kill trigger, it will stay in its spawn protection untill its out of said zone, please be aware!
 
 ## Make sure to pack the map with the nav when uploading it to the workshop.
 
