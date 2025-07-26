@@ -93,12 +93,18 @@ do it with a 1 second delay.
 extras:
 Zr Allows you to have info targets with settings.
 ```zr_nomusic``` Disables ZR music.
+
 ```zr_xeno_extras``` Makes the map have xeno lab logic.
+
 ```zr_alternative_extras``` Allows Hyperblitzkrieg.
+
 ```zr_disablespawn_protection``` Disables spawn protection entirely.
+
 ```zr_disable_randomspawn``` Disables random spawns from enemies such as villager, or diversionistios
 
+
 Spawn protection rules:
+
 by default ZR will give npcs a spawn protection of 0.5 seconds.
 If an npc is seen to be inside a ```nav_avoid``` or any type of kill trigger, it will stay in its spawn protection untill its out of said zone, please be aware!
 
