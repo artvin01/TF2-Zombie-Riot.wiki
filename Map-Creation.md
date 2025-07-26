@@ -96,6 +96,7 @@ Zr Allows you to have info targets with settings.
 ```zr_xeno_extras``` Makes the map have xeno lab logic.
 ```zr_alternative_extras``` Allows Hyperblitzkrieg.
 ```zr_disablespawn_protection``` Disables spawn protection entirely.
+```zr_disable_randomspawn``` Disables random spawns from enemies such as villager, or diversionistios
 
 Spawn protection rules:
 by default ZR will give npcs a spawn protection of 0.5 seconds.
