@@ -92,6 +92,7 @@ do it with a 1 second delay.
 
 extras:
 Zr Allows you to have info targets with settings.
+
 ```zr_nomusic``` Disables ZR music.
 
 ```zr_xeno_extras``` Makes the map have xeno lab logic.
@@ -106,7 +107,7 @@ Zr Allows you to have info targets with settings.
 Spawn protection rules:
 
 by default ZR will give npcs a spawn protection of 0.5 seconds.
-If an npc is seen to be inside a ```nav_avoid``` or any type of kill trigger, it will stay in its spawn protection untill its out of said zone, please be aware!
+If an npc is seen to be inside a ```nav_avoid``` or any type of ```trigger_hurt```, it will stay in its spawn protection untill its out of said zone, please be aware!
 
 ## Make sure to pack the map with the nav when uploading it to the workshop.
 
