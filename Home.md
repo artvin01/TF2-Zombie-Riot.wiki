@@ -1,5 +1,10 @@
 Welcome to the TF2-Zombie-Riot wiki!
 
-Map Creation: [Wiki](https://github.com/artvin01/TF2-Zombie-Riot/wiki/Map-Creation)
+Map Creation: 
+[Map Wiki](https://github.com/artvin01/TF2-Zombie-Riot/wiki/Map-Creation)
 
-How to setup a ZR server [Server](https://github.com/artvin01/TF2-Zombie-Riot/wiki/Setting-up-a-dedicated-server)
+How to setup a ZR 
+[Server](https://github.com/artvin01/TF2-Zombie-Riot/wiki/Setting-up-a-dedicated-server)
+
+How to make your own Waveset
+[Wavset Wiki](https://github.com/artvin01/TF2-Zombie-Riot/wiki/Creating-Wavesets)
