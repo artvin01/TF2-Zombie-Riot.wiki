@@ -136,3 +136,17 @@ Makes enemy count stay at this no matter the scaling
 
 if not whatever reason you need more then 250 (max cap) in 1 wave    
 `ingore_max_cap` "1" 
+
+Adds waiting time before that enemy spawns or whatever after it spawns   
+`waiting_time_give` "0.0"   
+
+`boss` "2" forces 30 seconds, this can be overritten with this   
+`boss` "3" just has no waiting time   
+
+Lastman forces 45 seconds anyways if it was "boss" "2" or "3"    
+
+
+Makes npcs think in a multiplicative of this   
+its like attackspeed.   
+`extra_thinkspeed` "1.65"   
+Makes them think 65% slower, if you want 2x faster, do "0.5"   
