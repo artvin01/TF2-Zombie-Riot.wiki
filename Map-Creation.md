@@ -26,6 +26,7 @@ make sure to filter for only npcs regarding this.
 
 -If your map is multistage, make sure to mark any areas where players arent supposed to be with a trigger hurt, this makes sure random spawn npcs wont go there.
 
+-Try to keep map edict count below 300 to be safe with the amount of potential players and npcs.
 
 # Navmesh creation
 
