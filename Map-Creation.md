@@ -84,7 +84,7 @@ Having a logic_relay named ```zr_gamelost``` will be triggered when players lost
 
 Triggering a logic_relay named ```nav_reloader``` will update the nav mesh with the current func_nav_blocker settings
 
-Triggering a logic_relay named ```zr_wavefinish_wave_X``` X stands for wave the wave that just got completed.
+Triggering a logic_relay named ```zr_waveend_``` X stands for wave the wave that just got completed.
 This does not trigger in freeplay.
 
 
