@@ -52,7 +52,7 @@ srcds.exe -console -game tf +sv_pure 0 +map zr_evil_pumpkin_farm_v16
 You can safely ignore .sp and .inc as those are for scripting
 
 1. Download [TF2Attributes](https://github.com/FlaminSarge/tf2attributes/releases) (.smx to plugins, .txt to gamedata)
-2. Download [SM-TFEconData](https://github.com/nosoop/tf2attributes/releases) (.smx to plugins, .txt to gamedata)
+2. Download [SM-TFEconData](https://github.com/nosoop/SM-TFEconData) (.smx to plugins, .txt to gamedata)
 3. Download [SM-TFUtils](https://github.com/nosoop/SM-TFUtils/releases) (.smx to plugins, .txt to gamedata)
 4. Download [File Network](https://github.com/Batfoxkid/File-Network/releases) (.smx to plugins, .txt to gamedata)
 5. Download [Timescale Windows Fix](https://forums.alliedmods.net/showthread.php?t=324264) (.smx to plugins, .txt to gamedata)
@@ -61,6 +61,8 @@ You can safely ignore .sp and .inc as those are for scripting
 8. Download [CBaseNPC](https://github.com/TF2-DMB/CBaseNPC/releases) (.dll to extensions, .txt to gamedata)
 9. Download [SMExt-SourceScramble](https://github.com/nosoop/SMExt-SourceScramble/releases) (.dll to extensions)
 10. Download [Edit Limiter](https://raw.githubusercontent.com/sapphonie/tf2-edict-limiter/main/gamedata/edict_limiter.txt) (.txt to gamedata)
+11. Download [LoadSoundScript](https://github.com/haxtonsale/LoadSoundScript) (.dll to extension) 
+12. (If you want to compile the project by yourself) Download [MoreColors](https://github.com/DoctorMcKay/sourcemod-plugins/blob/master/scripting/include/morecolors.inc) (.inc to scripting/include)
 
 # Installing TF2: Zombie Riot
 
