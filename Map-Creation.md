@@ -32,6 +32,10 @@ make sure to filter for only npcs regarding this.
 
 ## nav_walk
 this is coded in so that the npcs wont do their avoud obstacle code, beware that wit WILL make them get stuck on ledges so be really carefull where you use this.
+Video showcasing how to use said nav:
+
+https://github.com/user-attachments/assets/55953a73-cb3d-48ca-bf14-5827b73dab27
+
 
 ## nav_avoid
 This is coded in a way where it prevents the villager or any building type of npcs to go there or settle there, good for spawns if not marked with trigger kills
@@ -47,6 +51,7 @@ usually combined with nav_avoid
 Make 2 navs that connect to eachother with nav_jumps, npcs will jump between them if neccecary. their Jump are not 100% accurate, however.
 
 If you nav a map and notice npcs getting stuck on corners, follow this video for guidance:
+
 https://github.com/user-attachments/assets/2e9a9b37-217a-4c85-a2c7-63a677cf9b0c
 
 # Naving done easy:
@@ -55,8 +60,15 @@ Next up, Anywhere where its walkable mark it with ```nav_walkable```
 Then use ```nav_generate_incremental```
 At the end make sure to use this vscript and call it, it makes it auto detect any non walkable spots!
 
-[Vscript Disconnect Auto](https://tf2maps.net/downloads/disconnect-unreachable-adjacent-nav-areas.16744/)
-## warning, using this will reset nav_jumps.
+Make sure to disconnect to big navs
+
+Npcs are able to jump tiny gaps, but make sure to not overdo it.
+
+https://github.com/user-attachments/assets/a01b9487-42c4-4206-bd32-954db1e866e0
+
+How the nav looks:
+
+https://github.com/user-attachments/assets/233f1453-216c-406c-95eb-9d0b727f85af
 
 
 # Triggers
