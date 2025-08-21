@@ -56,7 +56,7 @@ https://github.com/user-attachments/assets/2e9a9b37-217a-4c85-a2c7-63a677cf9b0c
 
 # Naving done easy:
 Before generating a navmesh, set ```nav_max_view_distance 1```
-Next up, Anywhere where its walkable mark it with ```nav_walkable```
+Next up, Anywhere where its walkable mark it with ```nav_mark_walkable ```
 Then use ```nav_generate_incremental```
 At the end make sure to use this vscript and call it, it makes it auto detect any non walkable spots!
 
