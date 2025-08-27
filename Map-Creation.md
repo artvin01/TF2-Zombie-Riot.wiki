@@ -8,13 +8,15 @@ General guidelines to follow:
 
 -Player clips block players and red npcs
 
--If theres any stuckspot the plugin doesnt auto detect, please mark them with a func trigger hurt with ```DROWN``` dmg, forgivenes and 20 -> 2000 dmg
+-If theres any stuckspot the plugin doesnt auto detect, please mark them with a `trigger_hurt` with ```DROWN``` dmg.
 
--dont make any anti npc trigger hurts, but if you do:
+-dont make any anti npc `trigger_hurt`, but if you do, make the dmg not go above 5k as it can ruin gameplay.
 no forgiveness, 9999999 dmg slash
 make sure to filter for only npcs regarding this.
 
--Make sure any and all places where players can go, you can WALK to, npcs cant jump automatically, they can jump if you use nav_jump (See nav instructions below)
+-To teleport npcs back to the last valid position, use a `trigger_hurt` with ```DROWN``` and 999999 damage (NPC flag must be enabled, can also include players to kill them off.)
+
+-To make npc have a big leap, use `nav_jump` (See nav instructions below)
 
 -make sure your map has atleast 4-32 spawnpoints, depending on mapsize, the plugin will see what spawn is closest and spawns npcs there.
 
