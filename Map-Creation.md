@@ -10,9 +10,7 @@ General guidelines to follow:
 
 -If theres any stuckspot the plugin doesnt auto detect, please mark them with a `trigger_hurt` with ```DROWN``` dmg.
 
--dont make any anti npc `trigger_hurt`, but if you do, make the dmg not go above 5k as it can ruin gameplay.
-no forgiveness, 9999999 dmg slash
-make sure to filter for only npcs regarding this.
+-dont make any anti npc `trigger_hurt`, but if you do, make the dmg not go above 5k as it can ruin gameplay, as it would oneshot most enemies.
 
 -To teleport npcs back to the last valid position, use a `trigger_hurt` with ```DROWN``` and 999999 damage (NPC flag must be enabled, can also include players to kill them off.)
 
