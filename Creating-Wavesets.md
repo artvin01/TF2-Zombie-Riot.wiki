@@ -105,6 +105,13 @@ if its 3, its a raidboss but it doesnt cause a 30second timer to preapre for the
 Automatically applies HP scaling if set to higher then 0   
 `is_boss`    "1"
 
+should be the npc spawn first regardless of others after it?
+its to circumvent how waves spawn things.
+Setting `is_boss` to anything higher then 1 will automatically set this to one.
+This will allow you to override it, or just give it to any other wave, it goes upto 2.
+Higher means itll spawn first.
+`priority`    "1"
+
 how much extra damage does the NPC deal, deafult 1.0   
 `extra_damage`            "5.0"
 
