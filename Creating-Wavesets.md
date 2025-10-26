@@ -2,6 +2,8 @@ For references see fast_X Wavesets.
 
 # Gloal Waveset Settings
 
+For music changes, see `fast_void.cfg` for all examples such as lastman, win, loss, etc.
+
 Gift chance multi   
 `gift_drop_chance_multiplier`    "1.5"
 
