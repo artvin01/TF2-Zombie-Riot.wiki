@@ -103,7 +103,8 @@ Is the NPC immune to nukes
 
 Is the NPC a boss?   
 If its 2, its a raidboss   
-if its 3, its a raidboss but it doesnt cause a 30second timer to preapre for the raidboss   
+if its 3, its a raidboss but it doesnt cause a 30second timer to preapre for the raidboss
+if its 4, itll respawn everyone even if they werent in the wave before, good for bossrushes
 Automatically applies HP scaling if set to higher then 0   
 `is_boss`    "1"
 
