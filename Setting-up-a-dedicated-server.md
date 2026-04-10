@@ -43,7 +43,7 @@ srcds.exe -console -game tf +sv_pure 0 +map zr_evil_pumpkin_farm_v16
 # Installing SourceMod
 (For more information, see the [AlliedModders Wiki](https://wiki.alliedmods.net/Installing_SourceMod)
 
-1. Download [SourceMod](https://www.sourcemod.net/downloads.php?branch=dev) (As of this writing, version 1.12 or newer)
+1. Download [SourceMod](https://www.sourcemod.net/downloads.php?branch=dev) (As of this writing, version [1.13.7299](https://sm.alliedmods.net/smdrop/1.13/sourcemod-1.13.0-git7299-windows.zip) is a must)
 2. Extract it to your server in your `tf` folder (lines up to be tf/addons/sourcemod/)
 
 # Installing Dependencies
@@ -62,7 +62,8 @@ You can safely ignore .sp and .inc as those are for scripting
 9. Download [SMExt-SourceScramble](https://github.com/nosoop/SMExt-SourceScramble/releases) (.dll to extensions)
 10. Download [Edit Limiter](https://raw.githubusercontent.com/sapphonie/tf2-edict-limiter/main/gamedata/edict_limiter.txt) (.txt to gamedata)
 11. Download [LoadSoundScript](https://github.com/haxtonsale/LoadSoundScript) (.dll to extension) 
-12. (If you want to compile the project by yourself) Download [MoreColors](https://github.com/DoctorMcKay/sourcemod-plugins/blob/master/scripting/include/morecolors.inc) (.inc to scripting/include)
+12. Download [vscript-ext](https://github.com/Mikusch/vscript-ext) (.dll to extension)
+13. (If you want to compile the project by yourself) Download [MoreColors](https://github.com/DoctorMcKay/sourcemod-plugins/blob/master/scripting/include/morecolors.inc) (.inc to scripting/include)
 
 # Installing TF2: Zombie Riot
 
