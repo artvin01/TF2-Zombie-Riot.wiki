@@ -43,7 +43,7 @@ srcds.exe -console -game tf +sv_pure 0 +map zr_evil_pumpkin_farm_v16
 # Installing SourceMod
 (For more information, see the [AlliedModders Wiki](https://wiki.alliedmods.net/Installing_SourceMod)
 
-1. Download [SourceMod](https://www.sourcemod.net/downloads.php?branch=dev) (As of this writing, version [1.13.7299](https://sm.alliedmods.net/smdrop/1.13/sourcemod-1.13.0-git7299-windows.zip) is a must)
+1. Download [SourceMod](https://sm.alliedmods.net/downloads.php?branch=stable)
 2. Extract it to your server in your `tf` folder (lines up to be tf/addons/sourcemod/)
 
 # Installing Dependencies
@@ -53,7 +53,6 @@ You can safely ignore .sp and .inc as those are for scripting
 
 1. Download [TF2Attributes](https://github.com/FlaminSarge/tf2attributes/releases) (.smx to plugins, .txt to gamedata)
 2. Download [SM-TFEconData](https://github.com/nosoop/SM-TFEconData) (.smx to plugins, .txt to gamedata)
-3. Download [SM-TFUtils](https://github.com/nosoop/SM-TFUtils/releases) (.smx to plugins, .txt to gamedata)
 4. Download [File Network](https://github.com/Batfoxkid/File-Network/releases) (.smx to plugins, .txt to gamedata)
 5. Download [Timescale Windows Fix](https://forums.alliedmods.net/showthread.php?t=324264) (.smx to plugins, .txt to gamedata)
 6. Download [TF2Items](https://builds.limetech.io/?project=tf2items) (.dll to extensions, .txt to gamedata)
